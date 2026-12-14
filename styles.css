@@ -842,3 +842,19 @@ div.dn{color:var(--ink)} /* .dn juga dipakai sebagai pembungkus donut; jangan ik
 #peta .gstage{background:radial-gradient(ellipse closest-side at 50% 48%,rgba(2,9,16,.94) 0%,rgba(3,8,14,.78) 42%,rgba(3,8,14,.34) 74%,transparent 100%)}
 #peta #gcv{-webkit-mask-image:radial-gradient(ellipse closest-side at 50% 48%,#000 0,#000 86%,rgba(0,0,0,.45) 94%,transparent 100%);mask-image:radial-gradient(ellipse closest-side at 50% 48%,#000 0,#000 86%,rgba(0,0,0,.45) 94%,transparent 100%)}
 
+
+.stage-bg .hslides{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.stage-bg .hslides i{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;z-index:1;transform:translateZ(0);will-change:opacity,transform;transition:opacity 2.4s cubic-bezier(.45,.05,.55,.95);animation:hsz 22s ease-in-out infinite alternate}
+.stage-bg .hslides i.on{opacity:1;z-index:2}
+.stage-bg .hslides::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(180deg,rgba(10,8,6,.9),rgba(10,8,6,.83) 55%,rgba(10,8,6,.97))}
+@keyframes hsz{from{transform:translateZ(0) scale(1.03)}to{transform:translateZ(0) scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.stage-bg .hslides i{animation:none;transition:opacity .6s}}
+
+
+.stage .cta .btn.pri{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 28px -10px rgba(0,0,0,.45);transition:background .25s,transform .25s}
+.stage .cta .btn.pri:hover{background:rgba(255,255,255,.22);transform:translateY(-1px)}
+
+
+.nav .btn.sm{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:8px;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 28px -10px rgba(0,0,0,.45);transition:background .25s,transform .25s}
+.nav .btn.sm:hover{background:rgba(255,255,255,.22);transform:translateY(-1px)}
+
